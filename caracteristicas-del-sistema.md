@@ -1,0 +1,1 @@
+caracteristias del sistema
