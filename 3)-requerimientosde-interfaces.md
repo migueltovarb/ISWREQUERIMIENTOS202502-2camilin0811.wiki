@@ -107,7 +107,7 @@ GET /api/eventos/activos
 
 ---
 
-3.5 Diseño Estético y Experiencia de Usuario
+## 3.5 Diseño Estético y Experiencia de Usuario
 
 El diseño de la interfaz gráfica sigue un enfoque centrado en el usuario, priorizando la simplicidad, accesibilidad y consistencia visual.
 
@@ -127,7 +127,7 @@ Contraste adecuado entre texto y fondo.
 
 Soporte para lectores de pantalla (etiquetas ARIA).
 
-3.6 Conclusión de las Interfaces Externas
+## 3.6 Conclusión de las Interfaces Externas
 
 Los requerimientos de interfaz de la PRCE aseguran que el sistema sea intuitivo, accesible y seguro, garantizando una comunicación fluida entre los usuarios y las funcionalidades internas del sistema.
 La integración de bocetos, maquetas y diagramas de navegación permitirá visualizar la estructura del sistema antes de su implementación final.
