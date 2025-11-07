@@ -104,3 +104,28 @@ GET /api/eventos/activos
     {"id": 102, "titulo": "Seminario TIC", "fecha": "2025-09-05"}
   ]
 }
+
+3.5 Diseño Estético y Experiencia de Usuario
+
+El diseño de la interfaz gráfica sigue un enfoque centrado en el usuario, priorizando la simplicidad, accesibilidad y consistencia visual.
+
+Aspectos de diseño:
+
+Tipografía moderna y legible (por ejemplo, Roboto o Open Sans).
+
+Colores institucionales: tonos azules, grises y acentos naranjas.
+
+Iconos vectoriales basados en la biblioteca Lucide o FontAwesome.
+
+Transiciones suaves y botones con retroalimentación visual.
+
+Accesibilidad:
+
+Contraste adecuado entre texto y fondo.
+
+Soporte para lectores de pantalla (etiquetas ARIA).
+
+3.6 Conclusión de las Interfaces Externas
+
+Los requerimientos de interfaz de la PRCE aseguran que el sistema sea intuitivo, accesible y seguro, garantizando una comunicación fluida entre los usuarios y las funcionalidades internas del sistema.
+La integración de bocetos, maquetas y diagramas de navegación permitirá visualizar la estructura del sistema antes de su implementación final.
