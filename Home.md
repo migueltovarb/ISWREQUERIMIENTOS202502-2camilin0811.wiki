@@ -27,14 +27,14 @@ Centralizar y digitalizar el proceso de **planificación, gestión y seguimiento
 
 ##  Funcionalidades Principales
 
-- 🗓️ **Gestión de eventos:** crear, editar, duplicar o eliminar eventos fácilmente.  
-- 👥 **Registro de usuarios:** alta y administración de cuentas con roles y permisos diferenciados.  
-- 🧾 **Control de asistencia:** registro manual o mediante escaneo de código QR.  
-- 🏅 **Generación automática de certificados:** emisión de certificados en formato PDF con firma digital.  
-- 💌 **Notificaciones y recordatorios:** envío de correos automáticos ante inscripciones, cambios o cancelaciones.  
-- 📊 **Reportes y estadísticas:** panel con indicadores de participación, pagos y asistencia general.  
-- 💳 **Pagos en línea:** integración con pasarela de pagos segura para eventos con costo.  
-- 🔐 **Seguridad y respaldo:** autenticación segura, cifrado de datos y copias automáticas de seguridad.  
+-  **Gestión de eventos:** crear, editar, duplicar o eliminar eventos fácilmente.  
+-  **Registro de usuarios:** alta y administración de cuentas con roles y permisos diferenciados.  
+-  **Control de asistencia:** registro manual o mediante escaneo de código QR.  
+-  **Generación automática de certificados:** emisión de certificados en formato PDF con firma digital.  
+-  **Notificaciones y recordatorios:** envío de correos automáticos ante inscripciones, cambios o cancelaciones.  
+-  **Reportes y estadísticas:** panel con indicadores de participación, pagos y asistencia general.  
+-  **Pagos en línea:** integración con pasarela de pagos segura para eventos con costo.  
+-  **Seguridad y respaldo:** autenticación segura, cifrado de datos y copias automáticas de seguridad.  
 -  **Compatibilidad y accesibilidad:** diseño adaptable a distintos dispositivos y navegadores.  
 
 ---
