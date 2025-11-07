@@ -524,7 +524,7 @@ Este conjunto servirá como base para los **requerimientos funcionales** y el **
 
 ---
 
-## 4.16Conclusión General  
+## 4.16 Conclusión General  
 
 Con estas **40 historias de usuario**, la **Plataforma Web de Registro y Control de Eventos (PRCE)** cubre de manera integral los módulos de:
 - Administración del sistema  
