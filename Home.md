@@ -39,39 +39,16 @@ Centralizar y digitalizar el proceso de **planificación, gestión y seguimiento
 
 ---
 
-## 📑 Documentación del Proyecto (SRS)
-
-Toda la documentación formal del sistema, incluyendo la **Especificación de Requerimientos de Software (SRS)**, los **diagramas UML**, **wireframes**, y el **análisis funcional**, se encuentra disponible en la **Wiki del proyecto**, organizada en las siguientes secciones:
-
-- [1. Descripción general](1-Descripcion-General.md)  
-- [2. Requerimientos del sistema](2-Requerimientos.md)  
-- [3. Historias de usuario](3-Historias-de-Usuario.md)  
-- [4. Guías de uso](4-Guias-de-Uso.md)  
-- [5. Guía técnica](5-Guia-Tecnica.md)  
-- [6. Contribución y mantenimiento](6-Contribucion-y-Mantenimiento.md)  
-- [7. Recursos adicionales](7-Recursos-Adicionales.md)
-
-> 💡 *Consejo:* Esta wiki es la base documental del proyecto y se actualiza con cada nueva versión del sistema.
-
----
-
 ## 👤 Autor
 
-**Camilin [Tu Apellido o seudónimo preferido]**  
-Desarrolladora del Proyecto de Gestión de Eventos Institucionales  
+**[Andres Camilo Muñoz Bolaños]**  
+EMAIL: andres.munozbol@campusucc.edu.co
 
 ---
 
 ## 🎓 Información del Curso
 
-**Materia:** Ingeniería de Requisitos  
-**Período Académico:** 2025-02  
-**Proyecto:** Sistema Web de Gestión de Eventos Institucionales  
-**Institución:** [Nombre de la Universidad o Institución]  
+**Materia:** Ingeniería de Requisitos   
+**Proyecto:** proyecto de registro y control de eventos
+**Institución:** [universidad cooperativa de Colombia] 
 
----
-
-
-elaborado por Andres Camilo Muñoz Bolaños.
-universidad cooperativa de Colombia
-EMAIL: andres.munozbol@campusucc.edu.co
