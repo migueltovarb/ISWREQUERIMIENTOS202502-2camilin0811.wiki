@@ -1,5 +1,3 @@
-p>Este índice enlaza cada historia de usuario (HU) con su issue correspondiente en GitHub.</p>
-
 
 | Emoji | ID | Título | Enlace |
 |-------|----|--------|--------|
