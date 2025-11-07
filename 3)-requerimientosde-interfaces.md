@@ -74,7 +74,32 @@ El sistema se comunica con componentes de software externos para asegurar la fun
 
 ---
 
-## 3.4 Interfaz de Comunicación  
+## 3.4 Diseño Estético y Experiencia de Usuario
+
+El diseño de la interfaz gráfica sigue un enfoque centrado en el usuario, priorizando la simplicidad, accesibilidad y consistencia visual.
+
+Aspectos de diseño:
+
+Tipografía moderna y legible (por ejemplo, Roboto o Open Sans).
+
+Colores institucionales: tonos azules, grises y acentos naranjas.
+
+Iconos vectoriales basados en la biblioteca Lucide o FontAwesome.
+
+Transiciones suaves y botones con retroalimentación visual.
+
+Accesibilidad:
+
+Contraste adecuado entre texto y fondo.
+
+Soporte para lectores de pantalla (etiquetas ARIA).
+
+## 3.5 Conclusión de las Interfaces Externas
+
+Los requerimientos de interfaz de la PRCE aseguran que el sistema sea intuitivo, accesible y seguro, garantizando una comunicación fluida entre los usuarios y las funcionalidades internas del sistema.
+La integración de bocetos, maquetas y diagramas de navegación permitirá visualizar la estructura del sistema antes de su implementación final.
+
+## 3.6 Interfaz de Comunicación  
 
 La plataforma utiliza un modelo de comunicación **cliente-servidor**, donde el intercambio de datos se realiza mediante **peticiones HTTP/HTTPS**.  
 
@@ -105,29 +130,3 @@ GET /api/eventos/activos
   ]
 }
 
----
-
-## 3.5 Diseño Estético y Experiencia de Usuario
-
-El diseño de la interfaz gráfica sigue un enfoque centrado en el usuario, priorizando la simplicidad, accesibilidad y consistencia visual.
-
-Aspectos de diseño:
-
-Tipografía moderna y legible (por ejemplo, Roboto o Open Sans).
-
-Colores institucionales: tonos azules, grises y acentos naranjas.
-
-Iconos vectoriales basados en la biblioteca Lucide o FontAwesome.
-
-Transiciones suaves y botones con retroalimentación visual.
-
-Accesibilidad:
-
-Contraste adecuado entre texto y fondo.
-
-Soporte para lectores de pantalla (etiquetas ARIA).
-
-## 3.6 Conclusión de las Interfaces Externas
-
-Los requerimientos de interfaz de la PRCE aseguran que el sistema sea intuitivo, accesible y seguro, garantizando una comunicación fluida entre los usuarios y las funcionalidades internas del sistema.
-La integración de bocetos, maquetas y diagramas de navegación permitirá visualizar la estructura del sistema antes de su implementación final.
