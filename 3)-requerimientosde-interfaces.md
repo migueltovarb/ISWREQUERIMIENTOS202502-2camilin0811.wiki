@@ -105,6 +105,8 @@ GET /api/eventos/activos
   ]
 }
 
+---
+
 3.5 Diseño Estético y Experiencia de Usuario
 
 El diseño de la interfaz gráfica sigue un enfoque centrado en el usuario, priorizando la simplicidad, accesibilidad y consistencia visual.
