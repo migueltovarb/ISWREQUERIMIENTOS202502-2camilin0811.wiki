@@ -41,7 +41,7 @@ Centralizar y digitalizar el proceso de **planificación, gestión y seguimiento
 
 ##  Autor
 
-**[Andres Camilo Muñoz Bolaños]**  
+**Andres Camilo Muñoz Bolaños**  
 EMAIL: andres.munozbol@campusucc.edu.co
 
 ---
