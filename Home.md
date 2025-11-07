@@ -49,6 +49,6 @@ EMAIL: andres.munozbol@campusucc.edu.co
 ##  Información del Curso
 
 **Materia:** Ingeniería de Requisitos   
-**Proyecto:** proyecto de registro y control de eventos
+**Proyecto:** registro y control de eventos
 **Institución:** [universidad cooperativa de Colombia] 
 
