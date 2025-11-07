@@ -21,7 +21,7 @@ La aplicación busca ofrecer una experiencia **ágil, transparente y segura**, g
 
 ##  Objetivo General
 
-Centralizar y digitalizar el proceso de **planificación, gestión y seguimiento de eventos institucionales**, mejorando la coordinación, el control de asistencia y la satisfacción de los participantes mediante una interfaz web moderna, accesible y responsiva.
+Centralizar y digitalizar el proceso de **planificación, gestión y seguimiento de eventos ** mejorando la coordinación, el control de asistencia y la satisfacción de los participantes mediante una interfaz web moderna, accesible y responsiva.
 
 ---
 
