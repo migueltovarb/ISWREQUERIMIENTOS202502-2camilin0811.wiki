@@ -1,4 +1,3 @@
-## 5). Requerimientos No Funcionales
 
 Los **Requerimientos No Funcionales (RNF)** establecen las condiciones de calidad, seguridad, rendimiento y mantenimiento que debe cumplir la **Plataforma Web de Registro y Control de Eventos (PRCE)**.  
 Estos requisitos aseguran que el sistema sea confiable, accesible y adaptable, brindando una experiencia estable tanto a los administradores como a los usuarios finales.
