@@ -1,5 +1,5 @@
 
-| Requerimiento| Título | Enlace |
+| R|ID| Título | Enlace |
 |-------|----|--------|--------|
  | HU-01 | Creación de eventos | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2camilin0811/issues/1) |
  | HU-02 | Edición de eventos | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2camilin0811/issues/2) |
