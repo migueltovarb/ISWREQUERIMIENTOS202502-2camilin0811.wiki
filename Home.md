@@ -1,7 +1,7 @@
 
-# 🎟️ proyecto de registro y control de eventos
+#  proyecto de registro y control de eventos
 
-## 🧭 Descripción del Proyecto
+##  Descripción del Proyecto
 
 Este proyecto consiste en el desarrollo de una **plataforma web para el registro y control de eventos**, orientada a optimizar la organización, participación y comunicación entre **administradores, organizadores y asistentes**.
 
@@ -19,13 +19,13 @@ La aplicación busca ofrecer una experiencia **ágil, transparente y segura**, g
 
 ---
 
-## 🎯 Objetivo General
+##  Objetivo General
 
 Centralizar y digitalizar el proceso de **planificación, gestión y seguimiento de eventos institucionales**, mejorando la coordinación, el control de asistencia y la satisfacción de los participantes mediante una interfaz web moderna, accesible y responsiva.
 
 ---
 
-## ⚙️ Funcionalidades Principales
+##  Funcionalidades Principales
 
 - 🗓️ **Gestión de eventos:** crear, editar, duplicar o eliminar eventos fácilmente.  
 - 👥 **Registro de usuarios:** alta y administración de cuentas con roles y permisos diferenciados.  
@@ -35,18 +35,18 @@ Centralizar y digitalizar el proceso de **planificación, gestión y seguimiento
 - 📊 **Reportes y estadísticas:** panel con indicadores de participación, pagos y asistencia general.  
 - 💳 **Pagos en línea:** integración con pasarela de pagos segura para eventos con costo.  
 - 🔐 **Seguridad y respaldo:** autenticación segura, cifrado de datos y copias automáticas de seguridad.  
-- 📱 **Compatibilidad y accesibilidad:** diseño adaptable a distintos dispositivos y navegadores.  
+-  **Compatibilidad y accesibilidad:** diseño adaptable a distintos dispositivos y navegadores.  
 
 ---
 
-## 👤 Autor
+##  Autor
 
 **[Andres Camilo Muñoz Bolaños]**  
 EMAIL: andres.munozbol@campusucc.edu.co
 
 ---
 
-## 🎓 Información del Curso
+##  Información del Curso
 
 **Materia:** Ingeniería de Requisitos   
 **Proyecto:** proyecto de registro y control de eventos
