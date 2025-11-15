@@ -27,7 +27,7 @@ El diseño general busca ofrecer una experiencia intuitiva, con menús claros, f
 
 ---
 
-### 📸 
+### 
 
 
 | **Sección de la Plataforma** | **Descripción del boceto a incluir** | **Formato sugerido** |
