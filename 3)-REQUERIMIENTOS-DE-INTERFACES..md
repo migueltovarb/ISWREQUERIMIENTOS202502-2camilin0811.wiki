@@ -7,7 +7,7 @@
 
 La interfaz de usuario de la **PRCE** está diseñada bajo los principios de **usabilidad, claridad y accesibilidad**, permitiendo que cualquier usuario, sin importar su nivel técnico, pueda interactuar fácilmente con el sistema.  
 
-<img width="2000" height="1851" alt="GuiaEstilosPRCE (1)" src="https://github.com/user-attachments/assets/bd62ff51-f0d2-4996-8ef7-246fd6b6907a" />
+<img width="1500" height="1200" alt="GuiaEstilosPRCE (1)" src="https://github.com/user-attachments/assets/bd62ff51-f0d2-4996-8ef7-246fd6b6907a" />
 
 ## 3.2 Interfaz de Hardware  
 
