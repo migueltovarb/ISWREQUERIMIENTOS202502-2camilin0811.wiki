@@ -6,7 +6,7 @@
 ## 3.1 Interfaz del Usuario  
 
 
-<img width="1500" height="1000" alt="GuiaEstilosPRCE (1)" src="https://github.com/user-attachments/assets/bd62ff51-f0d2-4996-8ef7-246fd6b6907a" />
+<img width="1945" height="2129" alt="GuiaEstilosPRCE (2)" src="https://github.com/user-attachments/assets/caa80482-56cf-4236-a697-b0723f10b0f8" />
 
 ## 3.2 Interfaz de Hardware  
 
