@@ -7,39 +7,7 @@
 
 La interfaz de usuario de la **PRCE** está diseñada bajo los principios de **usabilidad, claridad y accesibilidad**, permitiendo que cualquier usuario, sin importar su nivel técnico, pueda interactuar fácilmente con el sistema.  
 
-El diseño general busca ofrecer una experiencia intuitiva, con menús claros, formularios simplificados y una navegación coherente entre módulos.  
-
-### Características generales:
-- Diseño **responsivo**, adaptable a pantallas de escritorio, tablet y móvil.  
-- Paleta de colores institucional (personalizable según la organización).  
-- Iconografía y etiquetas descriptivas en cada sección.  
-- Retroalimentación visual para acciones (mensajes de éxito, error o advertencia).  
-- Uso de botones grandes y tipografía legible para mejorar la accesibilidad.  
-
-### Principales pantallas de la plataforma:
-1. **Pantalla de inicio de sesión:** acceso para administradores, organizadores y asistentes.  
-2. **Panel principal del administrador:** visualización de estadísticas, usuarios y eventos activos.  
-3. **Gestión de eventos:** creación, edición y eliminación de eventos.  
-4. **Registro e inscripción:** formulario para que los asistentes se registren y participen.  
-5. **Control de asistencia:** interfaz con lector de código QR o lista manual.  
-6. **Generación de certificados:** vista de descarga y validación de certificados emitidos.  
-7. **Módulo de reportes:** gráficos y tablas con indicadores de participación y asistencia.  
-
----
-
-### 
-
-
-| **Sección de la Plataforma** | **Descripción del boceto a incluir** | **Formato sugerido** |
-|-------------------------------|-------------------------------------|----------------------|
-| Inicio de sesión | Campos de usuario, contraseña y botón de acceso. | `![Login](bocetos/login.png)` |
-| Panel del administrador | Dashboard con estadísticas de eventos, usuarios y asistencia. | `![Panel Admin](bocetos/panel_admin.png)` |
-| Módulo de creación de eventos | Formulario para registrar nuevos eventos. | `![Crear Evento](bocetos/crear_evento.png)` |
-| Registro de participantes | Página donde los asistentes se inscriben a los eventos. | `![Registro Asistente](bocetos/registro_asistente.png)` |
-| Control de asistencia | Interfaz para escanear QR o marcar asistencia manual. | `![Asistencia](bocetos/control_asistencia.png)` |
-| Certificados y reportes | Ejemplo de visualización de certificados generados y reportes. | `![Reportes](bocetos/reportes.png)` |
-
----
+<img width="1945" height="1851" alt="GuiaEstilosPRCE (1)" src="https://github.com/user-attachments/assets/bd62ff51-f0d2-4996-8ef7-246fd6b6907a" />
 
 ## 3.2 Interfaz de Hardware  
 
